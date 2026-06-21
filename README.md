@@ -26,8 +26,6 @@ This repository contains the Power BI project **SK**.
 
 ## Technologies Used
 - Power BI Desktop
-- DAX
-- Power Query
 
 ## Author
 Created and maintained by Skandgupt Parmar.
